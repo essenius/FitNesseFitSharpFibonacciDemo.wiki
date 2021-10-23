@@ -20,7 +20,7 @@ TEST_RUNNER=dotnet
 FIXTURE_FOLDER=.
 COMMAND_PATTERN=%m ${FITSHARP_HOME}\\Runner.dll -c ${FIXTURE_FOLDER}\\config.xml
 ```
-```COMMAND_PATTERN``` is what FitNesse executes to start the test runner. So it tells FitSharp (```Runner.dll```) in the command line that it needs to look at the ```config.xml``` file in the folder where it runs.
+```COMMAND_PATTERN``` is what FitNesse executes to start the test runner. So it tells FitSharp (```Runner.dll```) in the command line that it needs to examine the ```config.xml``` file in the folder where it runs (which is the current folder where you started FitNesse from).
 
 Let's have a look at the FitNesse test page:
 
