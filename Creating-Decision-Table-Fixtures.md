@@ -1,6 +1,6 @@
 This page covers the basics of creating Decision Table fixtures. It starts with examining the decision table fixture that was created for the FitNesse demo.
 
-## The structure of the Fibonacci Demo
+## Examining the Fibonacci Demo
 
 Have a look at the function that we are creating a fixture for: [Functions.cs](../blob/master/ExtendedMath/ExtendedMath/Functions.cs).
 This is a quite simple function that calculates the nth a Fibonacci number based on an input n. To make it a bit more interesting we also throw an exception if the input is negative,
