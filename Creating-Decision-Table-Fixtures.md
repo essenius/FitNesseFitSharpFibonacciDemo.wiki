@@ -16,9 +16,9 @@ In this case, the file tells FitSharp that we are going to use ```ExtendedMathFi
 
 If you're interested in how Fitsharp knows it needs to use this XML file, that was specified in [plugins.properties](../blob/master/plugins.properties), FitNesse's configuration file.
 ```
+TEST_RUNNER=dotnet
 FIXTURE_FOLDER=.
 COMMAND_PATTERN=%m ${FITSHARP_HOME}\\Runner.dll -c ${FIXTURE_FOLDER}\\config.xml
-TEST_RUNNER=dotnet
 ```
 ```COMMAND_PATTERN``` is what FitNesse executes to start the test runner. So it tells FitSharp (```Runner.dll```) in the command line that it needs to look at the ```config.xml``` file in the folder where it runs.
 
