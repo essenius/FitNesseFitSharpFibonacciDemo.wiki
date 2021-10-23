@@ -2,16 +2,16 @@ This page covers the basics of creating Decision Table fixtures. It starts with 
 
 ## The Fibonacci Demo
 
-Have a look at the function that we are creating a fixture for: [Functions.cs](../../blob/master/ExtendedMath/ExtendedMath/Functions.cs).
+Have a look at the function that we are creating a fixture for: [Functions.cs](../blob/master/ExtendedMath/ExtendedMath/Functions.cs).
 This is a quite simple function that calculates the nth a Fibonacci number based on an input n. To make it a bit more interesting we also throw an exception if the input is negative,
 and we can also get an overflow. We use this function to show how to create a fixture for it. 
 
-That fixture can be seen in [FibonacciFixture.cs](../../blob/master/blob/master/ExtendedMath/ExtendedMathFixtures/FibonacciFixture.cs). 
+That fixture can be seen in [FibonacciFixture.cs](../blob/master/blob/master/ExtendedMath/ExtendedMathFixtures/FibonacciFixture.cs). 
 This is one of the simplest fixtures you can create, and it defines two members:
 * A property called ```InputValue```. This has a setter, so it can be used by Decision Tables to provide a column called ```Input Value``` as input. Since it also has a getter, it could also be used for returning the value should that be required.
 * A function called ```Fibonacci```, taking no parameters and returning an object. This function just calls the ```Functions.Fibonacci``` function in the system under test with the value of ```InputValue``` as parameter. We use an object so we can return both the integer value that the ```Functions.Fibonacci``` function returns, as well as the name of the exception if one is raised.
 
-there is also an XML file called [config.xml](../../blob/master/blob/master/ExtendedMath/ExtendedMathFixtures/config.xml). This is the file that configures the fixture for FitSharp. It is the plumbing that makes FitSharp know where to look for its assemblies and namespaces.
+there is also an XML file called [config.xml](../blob/master/blob/master/ExtendedMath/ExtendedMathFixtures/config.xml). This is the file that configures the fixture for FitSharp. It is the plumbing that makes FitSharp know where to look for its assemblies and namespaces.
 In this case, the file tells FitSharp that we are going to use ```ExtendedMathFixtures.dll```, and that we want to use the namespace called ```ExtendedMathFixtures``` in it. We also make sure that we take the right runner. This sets the context for the pages in FitNesse.
 
 Let's have a look at the FitNesse test page:
