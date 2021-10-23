@@ -14,7 +14,7 @@ This is one of the simplest fixtures you can create, and it defines two members:
 there is also an XML file called [config.xml](../../blob/master/blob/master/ExtendedMath/ExtendedMathFixtures/config.xml). This is the file that configures the fixture for FitSharp. It is the plumbing that makes FitSharp know where to look for its assemblies and namespaces.
 In this case, the file tells FitSharp that we are going to use ```ExtendedMathFixtures.dll```, and that we want to use the namespace called ```ExtendedMathFixtures``` in it. We also make sure that we take the right runner. This sets the context for the pages in FitNesse.
 
-Let's have a looking back at the FitNesse test page:
+Let's have a look at the FitNesse test page:
 
 ```
 |Fibonacci Fixture                             |
