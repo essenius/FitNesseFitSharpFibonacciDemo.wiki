@@ -1,5 +1,4 @@
-# Creating fixtures
-This page covers the basics of creating fixtures. It starts with examining the decision table fixture that was created for the FitNesse demo.
+This page covers the basics of creating Decision Table fixtures. It starts with examining the decision table fixture that was created for the FitNesse demo.
 
 ## The Fibonacci Demo
 
