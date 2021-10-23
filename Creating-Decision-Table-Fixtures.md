@@ -1,6 +1,6 @@
 This page covers the basics of creating Decision Table fixtures. It starts with examining the decision table fixture that was created for the FitNesse demo.
 
-## The Fibonacci Demo
+## The structure of the Fibonacci Demo
 
 Have a look at the function that we are creating a fixture for: [Functions.cs](../blob/master/ExtendedMath/ExtendedMath/Functions.cs).
 This is a quite simple function that calculates the nth a Fibonacci number based on an input n. To make it a bit more interesting we also throw an exception if the input is negative,
@@ -13,6 +13,14 @@ This is one of the simplest fixtures you can create, and it defines two members:
 
 there is also an XML file called [config.xml](../blob/master/ExtendedMath/ExtendedMathFixtures/config.xml). This is the file that configures the fixture for FitSharp. It is the plumbing that makes FitSharp know where to look for its assemblies and namespaces.
 In this case, the file tells FitSharp that we are going to use ```ExtendedMathFixtures.dll```, and that we want to use the namespace called ```ExtendedMathFixtures``` in it. We also make sure that we take the right runner. This sets the context for the pages in FitNesse.
+
+If you're interested in how Fitsharp knows it needs to use this XML file, that was specified in [plugins.properties](../blob/master/plugins.properties), FitNesse's configuration file.
+```
+FIXTURE_FOLDER=.
+COMMAND_PATTERN=%m ${FITSHARP_HOME}\\Runner.dll -c ${FIXTURE_FOLDER}\\config.xml
+TEST_RUNNER=dotnet
+```
+```COMMAND_PATTERN``` is what FitNesse executes to start the test runner. So it tells FitSharp (```Runner.dll```) in the command line that it needs to look at the ```config.xml``` file in the folder where it runs.
 
 Let's have a look at the FitNesse test page:
 
