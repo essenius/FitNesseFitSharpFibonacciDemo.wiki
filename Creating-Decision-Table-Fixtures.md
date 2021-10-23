@@ -46,7 +46,7 @@ Then FitNesse starts the testing process.
 
 ## More advanced features
 
-You are not restricted to just one input or output value to be checked. If you are using more than one, then FitNesse will first set all the setters, and only then call the output functions, independent of how you order the columns. To provide more ways of handling these tables efficiently, there are a few optional methods that you can define in Decision Table fixtures:
+You are not restricted to just one input or output value to be checked. If you are using more than one, then FitNesse will first set all the setters specified in the table, and only then call the getters, independent of how you order the columns. To provide more ways of handling these tables efficiently, there are a few optional methods that you can define in Decision Table fixtures:
 * ```void BeginTable()``` - Setup and initialization, called once, before processing the rows
 * ```void EndTable()``` - Cleanup and closedown, called once, after processing the last row 
 * ```void Reset()``` - Called once for each row, before any columns are processed. This can e.g. be used to cleanup row data.
