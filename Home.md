@@ -6,5 +6,5 @@ Welcome to the FitNesseFitSharpFibonacciDemo wiki!
 
 ![Fibonacci Test Run](images/FitNesseFibonacciTest.png)
 
-* [Configuring FitNesse and FitSharp(1-Configuring-FitNesse-And-FitSharp)
+* [Configuring FitNesse and FitSharp](1-Configuring-FitNesse-And-FitSharp)
 * [Creating Decision Table Fixtures](2-Creating-Decision-Table-Fixtures)
