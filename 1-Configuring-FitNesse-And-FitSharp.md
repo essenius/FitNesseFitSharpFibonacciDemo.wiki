@@ -1,5 +1,5 @@
 ## Folder Structure
-FitNesse is quite flexible in how you can set it up. We prefer to keep things a bit simple, and make the FitNesse applications, data and fixture folder root the same. 
+FitNesse is quite flexible in how you can set it up. In the setup here we keep things simple, and make the FitNesse applications and data folder root the same. A possible alternative is separating application and data.
 
 If you use the instructions in the readme, FitNesse will be setup under `%LOCALAPPDATA%`. That folder was chosen because it is a local folder which is usually accessible for both reading and writing, also in locked down environments. But you are free to put it somewhere else. The basic structure is shown below.
 
@@ -24,7 +24,7 @@ COMMAND_PATTERN=%m ${FITSHARP_HOME}\\Runner.dll -c config.xml
 
 ## Configuring FitSharp
 
-THe `COMMAND_PATTERN` variable refers to a file [`config.xml`](../blob/master/ExtendedMath/ExtendedMathFixtures/config.xml). This is the configuration file for FitSharp. It specifies the assemblies and associated namespaces we want to use in the tests, as well as the runner (which is always the same for Slim). In this example there is only one assembly and one namespace, but there can be multiple.
+The `COMMAND_PATTERN` variable refers to a file [`config.xml`](../blob/master/ExtendedMath/ExtendedMathFixtures/config.xml). This is the [configuration file for FitSharp](https://fitsharp.github.io/FitSharp/SuiteConfigurationFile.html). It specifies the assemblies and associated namespaces we want to use in the tests, as well as the runner (which is always the same for SLIM). In this example there is only one assembly and one namespace, but there can be multiple.
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -46,7 +46,7 @@ The command that the readme file uses is
 java -jar %LOCALAPPDATA%\FitNesse\fitnesse-standalone.jar -d %LOCALAPPDATA%\FitNesse -e 0
 ```
 
-Let's have a closer look. It runs the FitNesse jar file which should fire up the wiki. THe `-d %LOCALAPPDATA%\FitNesse` parameter specifies the data folder. This is the folder where FitNesse expects `plugins.properties`, as well as the folder `FitNesseRoot` where the Wiki will be located. The final parameter is `-e 0` which specifies that we don't want to use FitNesse's version control mechanism (based on zip files). Instead, we recommend using Git.
+Let's have a closer look. It runs the FitNesse jar file which should fire up the wiki. The `-d %LOCALAPPDATA%\FitNesse` parameter specifies the data folder. This is the folder where FitNesse expects `plugins.properties`, as well as the folder `FitNesseRoot` where the Wiki will be located. The final parameter is `-e 0` which specifies that we don't want to use FitNesse's version control mechanism (based on zip files). Instead, we recommend using Git.
 
 You may also have noticed that the readme specifies moving to the assembly folder before we start FitNesse. That makes this folder the current directory of the FitNesse process, which it uses as a basis of relative paths (such as `config.xml` in  `COMMAND_PATTERN`). In other words, it will look for `config.xml` in the current directory, and also the paths referred to in that file will be taken relative to the current directory. What you will typically see in all the fixture repos that the current directory is the directory of the fixture assembly. 
 
