@@ -1,13 +1,13 @@
 ## Folder Structure
 FitNesse is quite flexible in how you can set it up. We prefer to keep things a bit simple, and make the FitNesse applications, data and fixture folder root the same. 
 
-If you use the instructions in the readme, FitNesse will be setup under %LOCALAPPDATA%. That folder was chosen because it is a local folder which is usually accessible for both reading and writing, also in locked down environments. But you are free to put it somewhere else. The basic structure is shown below.
+If you use the instructions in the readme, FitNesse will be setup under `%LOCALAPPDATA%`. That folder was chosen because it is a local folder which is usually accessible for both reading and writing, also in locked down environments. But you are free to put it somewhere else. The basic structure is shown below.
 
 ![Folder Structure](images/FolderStructure.png)
 
 ## Configuring FitNesse
 
-FitNesse gets its configuration in two ways: the [command line](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.CommandLineArguments) and a [configuration file](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.ConfigurationFile called [plugins.properties](../blob/master/plugins.properties).
+FitNesse gets its configuration in two ways: the [command line](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.CommandLineArguments) and a [configuration file](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.ConfigurationFile) called [plugins.properties](../blob/master/plugins.properties).
 
 We use the configuration file to tell FitNesse that we want it to listen on port 8080, and are going to use the [SLIM](http://fitnesse.org/FitNesse.FullReferenceGuide.UserGuide.WritingAcceptanceTests.SliM) test system, with [FitSharp](https://fitsharp.github.io/) as test runner. We also want a timeout of 10 seconds (i.e. if the test runner doesn't respond within 10 seconds, the command fails). All commands here are predefined ones, except for `FITSHARP_HOME`. This is a variable, which you can use both in other entries as on FitNesse pages - they become available as FitNesse variables.
 
@@ -48,4 +48,13 @@ java -jar %LOCALAPPDATA%\FitNesse\fitnesse-standalone.jar -d %LOCALAPPDATA%\FitN
 
 Let's have a closer look. It runs the FitNesse jar file which should fire up the wiki. THe `-d %LOCALAPPDATA%\FitNesse` parameter specifies the data folder. This is the folder where FitNesse expects `plugins.properties`, as well as the folder `FitNesseRoot` where the Wiki will be located. The final parameter is `-e 0` which specifies that we don't want to use FitNesse's version control mechanism (based on zip files). Instead, we recommend using Git.
 
-You may also have noticed that the readme specifies moving to the assembly folder before we start FitNesse. That makes this folder the current directory of the FitNesse process, which it uses as a basis of relative paths (such as `config.xml` in  `COMMAND_PATTERN`). In other words, it will look for config.xml in the current directory, and also the paths referred to in that file will be taken relative to the current directory.
+You may also have noticed that the readme specifies moving to the assembly folder before we start FitNesse. That makes this folder the current directory of the FitNesse process, which it uses as a basis of relative paths (such as `config.xml` in  `COMMAND_PATTERN`). In other words, it will look for config.xml in the current directory, and also the paths referred to in that file will be taken relative to the current directory. What you will typically see in all the fixture repos that the current directory is the directory of the fixture assembly. 
+
+An alternative would be to put a single config.xml file in the FitNesse folder, and then add the paths to the dll in the AddAssembly entries. This way, you can also add multiple assemblies, enabling you to use more fixtures. For example:
+```xml
+<AddAssembly>ExtendedMath\ExtendedMathFixtures\bin\Deploy\net5.0\ExtendedMathFixtues.dll</AddAssembly>
+```
+The rest can be left te same.
+
+You would then also need to run FitNesse from within the `%LOCALAPPDATA%\FitNesse` folder.
+
