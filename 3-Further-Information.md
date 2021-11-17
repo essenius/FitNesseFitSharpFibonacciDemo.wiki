@@ -1,4 +1,4 @@
-## More examples
+## More examples/guidelines
 
 * [Game Management Demo](../../FitNesseFitSharpGameManagementDemo/wiki) - a walkthrough of the different fixture types in FitNesse along with associated C# fixtures, in an ATDD style engagement.
 * [Feature Demos](../../FitNesseFitSharpFeatureDemos/wiki) - going more in depth on the Wiki capabilities
