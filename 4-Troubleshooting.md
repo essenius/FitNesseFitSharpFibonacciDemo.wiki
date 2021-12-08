@@ -1,7 +1,27 @@
 Setting up FitNesse with FitSharp can be somewhat complicated as there is quite a bit of flexibility in configuring it. That's why the [readme](..) has a step-by-step explanation on how to set things up. However, if problems occur, these are things you can look at.
  
 ## Things to check
-First of all, make sure that you have all the directories right. How we have set things up:
+
+### .NET runtime
+First of all, make sure that you have the .NET 5 SDK or the .NET 5 runtime installed so you have the `dotnet` command available.
+Try it out by opening a command prompt and typing `dotnet`. If you get an error message, you need to install .NET 5. THe runtime should not require administrative privileges, if you download the zip file and unzip it to e.g. %localappdata%\dotnet. You then also need to add this folder to your profile's path. If after doing all this you type `dotnet` again, you should see:
+```
+% dotnet   
+
+Usage: dotnet [options]
+Usage: dotnet [path-to-application]
+
+Options:
+  -h|--help         Display help.
+  --info            Display .NET information.
+  --list-sdks       Display the installed SDKs.
+  --list-runtimes   Display the installed runtimes.
+
+path-to-application:
+  The path to an application .dll file to execute.
+```
+
+### Folder structure
 
 On Windows, the base folder is `%localappdata%` (which should normally be `C:\Users\accountname\AppData\Local`)
 * FitNesse - contains `fitnesse-standalone.jar` (the FitNesse application) and `plugins.properties` (its configuration file). This is the folder that the `-d` parameter of the FitNesse command line points to.
