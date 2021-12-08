@@ -46,7 +46,7 @@ It might make sense to copy the Command seen here, break out of FitNesse and run
 ```
 Starting FitNesse on port: 8080
 ^C%
-% dotnet /Users/rik.essenius/Documents/FitSharp/lib/net5.0/Runner.dll -c ./config.xml 1
+% dotnet /Users/essenius/Documents/FitSharp/lib/net5.0/Runner.dll -c ./config.xml 1
 Suite configuration file './config.xml' does not exist.
 Usage:
 	dotnet [ -r runnerClass ][ -a appConfigFile ][ -c suiteConfigFile ] ...
@@ -57,7 +57,7 @@ This shows that it could not find `config.xml`. Make sure you started FitNesse f
 Another possibility would be that the result is something like:
 ```
 System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
- ---> System.IO.FileNotFoundException: Could not load file or assembly '/Users/rik.essenius/Documents/FitNesse/ExtendedMath/ExtendedMathFixtures/bin/Deploy/net5.0/ExtendedMathFixturesq.dll'. The system cannot find the file specified.
+ ---> System.IO.FileNotFoundException: Could not load file or assembly '/Users/essenius/Documents/FitNesse/ExtendedMath/ExtendedMathFixtures/bin/Deploy/net5.0/ExtendedMathFixturesq.dll'. The system cannot find the file specified.
 ```
 
 Here it is more likely that the content of the `config.xml` file is not correct. A typo was made in the `AddAssembly` entry (`q` too many):
