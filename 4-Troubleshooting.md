@@ -1,5 +1,5 @@
-Setting up FitNesse with FitSharp can be somewhat complicated as there is quite a bit of flexibility.
-
+Setting up FitNesse with FitSharp can be somewhat complicated as there is quite a bit of flexibility in configuring it. That's why the readme(..) has a step-by-step explanation on how to set things up. However, if problems occur, these are things you can look at.
+ 
 ## Things to check
 First of all, make sure that you have all the directories right. How we have set things up:
 
