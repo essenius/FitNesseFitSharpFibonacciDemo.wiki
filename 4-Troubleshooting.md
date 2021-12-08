@@ -100,3 +100,10 @@ If the execution log shows a result like below screenshot, then FitNesse could n
 ![Execution Log 2](images/ExecutionLog2.png)
 
 By the way, if you make a change in `plugins.properties`, you will need to restart FitNesse before it takes effect (unlike for changes in `config.xml` files).
+
+If the dotnet command shows the following, then FitSharp works fine:
+```
+% dotnet /Users/essenius/Documents/FitSharp/lib/net5.0/Runner.dll -c ./config.xml 1
+Slim -- V0.5
+```
+If that is the case, you can break out of it, restart FitNesse and check if your problem is solved.
