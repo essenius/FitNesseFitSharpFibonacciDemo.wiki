@@ -9,3 +9,5 @@ Welcome to the FitNesseFitSharpFibonacciDemo wiki!
 * [Configuring FitNesse and FitSharp](1-Configuring-FitNesse-And-FitSharp)
 * [Creating Decision Table Fixtures](2-Creating-Decision-Table-Fixtures)
 * [Further information](3-Further-Information)
+
+[Acceptance Testing Wiki](https://github.com/essenius/AcceptanceTesting/wiki)
