@@ -54,7 +54,7 @@ An alternative would be to put a single config.xml file in the FitNesse folder, 
 ```xml
 <AddAssembly>ExtendedMath\ExtendedMathFixtures\bin\Deploy\net5.0\ExtendedMathFixtues.dll</AddAssembly>
 ```
-The rest can be left te same.
+The rest can be left the same.
 
 You would then also need to run FitNesse from within the `%LOCALAPPDATA%\FitNesse` folder.
 
