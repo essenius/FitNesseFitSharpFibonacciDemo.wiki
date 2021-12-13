@@ -58,7 +58,7 @@ The command pattern tells FitNesse how to run the test runner. The `-c` paramete
 
 ![Slim Server Died](images/SlimServerDied.png)
 
-The most likely cause of this is that FitSharp could not find the test assembly. That can mean that `config.xml` could not be found, or that it points to the wrong assembly. Check that you started FitNesse from the folder that contains config.xml, and that config.xml points to the right assembly.
+The most likely cause of this is that FitSharp could not find the test assembly. That can mean that `config.xml` could not be found, or that it points to the wrong assembly. Check that you started FitNesse from the folder that contains `config.xml`, and that `config.xml` points to the right assembly.
 
 For deeper troubleshooting you can have a look at the execution log:
 ![Execution Log 1](images/ExecutionLog1.png)
