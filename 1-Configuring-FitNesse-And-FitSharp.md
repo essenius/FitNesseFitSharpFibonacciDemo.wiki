@@ -9,7 +9,7 @@ If you use the instructions in the readme, FitNesse will be setup under `%LOCALA
 
 FitNesse gets its configuration in two ways: the [command line](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.CommandLineArguments) and a [configuration file](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.ConfigurationFile) called [plugins.properties](../blob/master/plugins.properties).
 
-We use the configuration file to tell FitNesse that we want it to listen on port 8080, and are going to use the [SLIM](http://fitnesse.org/FitNesse.FullReferenceGuide.UserGuide.WritingAcceptanceTests.SliM) test system, with [FitSharp](https://fitsharp.github.io/) as test runner. We also want a timeout of 10 seconds (i.e. if the test runner doesn't respond within 10 seconds, the command fails). All commands here are predefined ones, except for `FITSHARP_HOME`. This is a variable, which you can use both in other entries as on FitNesse pages - they become available as FitNesse variables.
+We use the configuration file to tell FitNesse that we want it to listen on port 8080, and are going to use the [SLIM](http://fitnesse.org/FitNesse.FullReferenceGuide.UserGuide.WritingAcceptanceTests.SliM) test system, with [FitSharp](https://fitsharp.github.io/) as test runner. We also want a timeout of 10 seconds (i.e. if the test runner doesn't respond within 10 seconds, the command fails). All commands here are predefined ones, except for `FITSHARP_HOME`. This is a variable, which you can use both in other entries and on FitNesse pages - they become available as FitNesse variables.
 
 ```
 Port=8080
