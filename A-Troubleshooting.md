@@ -23,7 +23,7 @@ path-to-application:
 
 ### Folder structure
 
-On Windows, the base folder is `%localappdata%` (which should normally be `C:\Users\accountname\AppData\Local`)
+On Windows, the base folder is `%LOCALAPPDATA%` (which should normally be `C:\Users\accountname\AppData\Local`)
 * FitNesse - contains `fitnesse-standalone.jar` (the FitNesse application) and `plugins.properties` (its configuration file). This is the folder that the `-d` parameter of the FitNesse command line points to.
     * FitNesseRoot - root of the Wiki tree. Should contain `FibonacciTest.wiki` (amongst others).
     * ExtendedMath - root of the fixture code
