@@ -4,7 +4,7 @@ Setting up FitNesse with FitSharp can be somewhat complicated as there is quite 
 
 ### .NET runtime
 First of all, make sure that you have the .NET 5 SDK or the .NET 5 runtime installed so you have the `dotnet` command available.
-Try it out by opening a command prompt and typing `dotnet`. If you get an error message, you need to install .NET 5. The runtime should not require administrative privileges, if you download the zip file and unzip it to e.g. `%localappdata%\dotnet`. You then also need to add this folder to your profile's path. If after doing all this you type `dotnet` again, you should see:
+Try it out by opening a command prompt and typing `dotnet`. If you get an error message, you need to install .NET 5. The runtime should not require administrative privileges, if you download the zip file and unzip it to e.g. `%LOCALAPPDATA%\dotnet`. You then also need to add this folder to your profile's path. If after doing all this you type `dotnet` again, you should see:
 ```
 % dotnet   
 
