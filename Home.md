@@ -11,4 +11,5 @@ Welcome to the FitNesseFitSharpFibonacciDemo wiki!
 * [Further information](3-Further-Information)
 * [Troubleshooting](A-Troubleshooting)
 
+## Theory
 [Acceptance Testing Wiki](../../AcceptanceTesting/wiki)
