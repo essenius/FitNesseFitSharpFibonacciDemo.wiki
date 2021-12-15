@@ -1,7 +1,9 @@
 ## Folder Structure
 FitNesse is quite flexible in how you can set it up. In the setup here we keep things simple, and make the FitNesse applications and data folder root the same. A possible alternative is separating application and data.
 
-If you use the instructions in the readme, FitNesse will be setup under `%LOCALAPPDATA%` on Windows, and `$HOME` on MacOS. Those folders were chosen because they are local folders which are usually accessible for both reading and writing, also in locked down environments. But you are free to put it somewhere else. The basic structure is shown below.
+If you use the instructions in the readme, FitNesse will be setup under `%LOCALAPPDATA%` on Windows, and `$HOME` on MacOS or Linux. Those folders were chosen because they are local folders which are usually accessible for both reading and writing, also in locked down environments. But you are free to put it somewhere else. For the rest of this page we'll refer to the Windows folder, so simply change that one if you are on a different platform. 
+
+The basic structure is shown below.
 
 ![Folder Structure](images/FolderStructure.png)
 
@@ -9,7 +11,7 @@ If you use the instructions in the readme, FitNesse will be setup under `%LOCALA
 
 FitNesse gets its configuration in two ways: the [command line](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.CommandLineArguments) and a [configuration file](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.ConfigurationFile) called [plugins.properties](../blob/master/plugins.properties).
 
-We use the configuration file to tell FitNesse that we want it to listen on port 8080, and are going to use the [SLIM](http://fitnesse.org/FitNesse.FullReferenceGuide.UserGuide.WritingAcceptanceTests.SliM) test system, with [FitSharp](https://fitsharp.github.io/) as test runner. We also want a timeout of 10 seconds (i.e. if the test runner doesn't respond within 10 seconds, the command fails). All commands here are predefined ones, except for `FITSHARP_HOME`. This is a variable, which you can use both in other entries and on FitNesse pages - they become available as FitNesse variables.
+The configuration file defines variables, and most of these variables are used by FitNesse to configure itself. We use it to tell FitNesse that we want it to listen on port 8080, and are going to use the [SLIM](http://fitnesse.org/FitNesse.FullReferenceGuide.UserGuide.WritingAcceptanceTests.SliM) test system, with [FitSharp](https://fitsharp.github.io/) as test runner. We also want a timeout of 10 seconds (i.e. if the test runner doesn't respond within 10 seconds, the command fails). `FITSHARP_HOME` is a normal variable, which you can use both in other entries and on FitNesse pages.
 
 ```
 Port=8080
