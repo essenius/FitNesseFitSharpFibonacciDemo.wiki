@@ -14,3 +14,5 @@
 * [Support Functions](../../FitNesseFitSharpSupportFunctions/wiki) - Date functions, calculations, and time series comparisons.
 * [Fixture Explorer](../../FitNesseFitSharpFixtureExplorer/wiki) - exploring the fixtures in a .NET assembly.
 
+## Theory
+* [Acceptance Testing Wiki](../../AcceptanceTesting/wiki)
