@@ -1,7 +1,7 @@
 ## Folder Structure
 FitNesse is quite flexible in how you can set it up. In the setup here we keep things simple, and make the FitNesse applications and data folder root the same. A possible alternative is separating application and data.
 
-If you use the instructions in the readme, FitNesse will be setup under `%LOCALAPPDATA%`. That folder was chosen because it is a local folder which is usually accessible for both reading and writing, also in locked down environments. But you are free to put it somewhere else. The basic structure is shown below.
+If you use the instructions in the readme, FitNesse will be setup under `%LOCALAPPDATA%` on Windows, and `$HOME` on MacOS. Those folders were chosen because they are local folders which are usually accessible for both reading and writing, also in locked down environments. But you are free to put it somewhere else. The basic structure is shown below.
 
 ![Folder Structure](images/FolderStructure.png)
 
