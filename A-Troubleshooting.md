@@ -3,8 +3,8 @@ Setting up FitNesse with FitSharp can be somewhat complicated as there is quite 
 ## Things to check
 
 ### .NET runtime
-First of all, make sure that you have the .NET 5 SDK or the .NET 5 runtime installed so you have the `dotnet` command available.
-Try it out by opening a command prompt and typing `dotnet`. If you get an error message, you need to install .NET 5. The runtime should not require administrative privileges, if you download the zip file and unzip it to e.g. `%LOCALAPPDATA%\dotnet`. You then also need to add this folder to your profile's path. If after doing all this you type `dotnet` again, you should see:
+First of all, make sure that you have the .NET 6 SDK or the .NET 6 runtime installed so you have the `dotnet` command available.
+Try it out by opening a command prompt and typing `dotnet`. If you get an error message, you need to install .NET 6. The runtime should not require administrative privileges, if you download the zip file and unzip it to e.g. `%LOCALAPPDATA%\dotnet`. You then also need to add this folder to your profile's path. If after doing all this you type `dotnet` again, you should see:
 ```
 % dotnet   
 
@@ -29,7 +29,7 @@ On Windows, the base folder is `%LOCALAPPDATA%` (which should normally be `C:\Us
     * ExtendedMath - root of the fixture code
         * `ExtendedMathFixtures\bin\Deploy\net5.0` should contain `ExtendedMath.dll`, `ExtendedMathFixtures.dll` and `config.xml`. This is the folder you need to be in when you start FitNesse
 * FitSharp - the FitSharp test runner
-    * `lib\net5.0` should contain `Runner.dll` and `fitSharp.dll` 
+    * `lib\net6.0` should contain `Runner.dll` and `fitSharp.dll` 
 
 On Macs, the base folder is `~/Documents`, the rest is the same (except for the folder separator)
 
@@ -43,11 +43,11 @@ TEST_RUNNER=dotnet
 ```
 PC:
 ```
-FITSHARP_HOME=${LOCALAPPDATA}\\FitSharp\\lib\\net5.0
+FITSHARP_HOME=${LOCALAPPDATA}\\FitSharp\\lib\\net6.0
 ```
 Mac:
 ```
-FITSHARP_HOME=${HOME}/Documents/FitSharp/lib/net5.0
+FITSHARP_HOME=${HOME}/Documents/FitSharp/lib/net6.0
 ```
 
 The command pattern tells FitNesse how to run the test runner. The `-c` parameter specifies the config file which is by convention called `config.xml` and is expected in the assembly folder.
@@ -68,7 +68,7 @@ It might make sense to copy the Command seen here, break out of FitNesse and run
 ```
 Starting FitNesse on port: 8080
 ^C%
-% dotnet /Users/essenius/Documents/FitSharp/lib/net5.0/Runner.dll -c ./config.xml 1
+% dotnet /Users/essenius/Documents/FitSharp/lib/net6.0/Runner.dll -c ./config.xml 1
 Suite configuration file './config.xml' does not exist.
 Usage:
 	dotnet [ -r runnerClass ][ -a appConfigFile ][ -c suiteConfigFile ] ...
@@ -105,7 +105,7 @@ By the way, if you make a change in `plugins.properties`, you will need to resta
 
 If the dotnet command shows the following, then FitSharp works fine:
 ```
-% dotnet /Users/essenius/Documents/FitSharp/lib/net5.0/Runner.dll -c ./config.xml 1
+% dotnet /Users/essenius/Documents/FitSharp/lib/net6.0/Runner.dll -c ./config.xml 1
 Slim -- V0.5
 ```
 If that is the case, you can break out of it, restart FitNesse and check if your problem is solved.
