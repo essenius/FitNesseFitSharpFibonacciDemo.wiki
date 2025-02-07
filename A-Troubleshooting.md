@@ -3,8 +3,8 @@ Setting up FitNesse with FitSharp can be somewhat complicated as there is quite 
 ## Things to check
 
 ### .NET runtime
-First of all, make sure that you have the .NET 6 SDK or the .NET 6 runtime installed so you have the `dotnet` command available.
-Try it out by opening a command prompt and typing `dotnet`. If you get an error message, you need to install .NET 6. The runtime should not require administrative privileges, if you download the zip file and unzip it to e.g. `%LOCALAPPDATA%\dotnet`. You then also need to add this folder to your profile's path. If after doing all this you type `dotnet` again, you should see:
+First of all, make sure that you have the .NET 8 SDK or the .NET 8 runtime installed so you have the `dotnet` command available.
+Try it out by opening a command prompt and typing `dotnet`. If you get an error message, you need to install .NET 8. The runtime should not require administrative privileges, if you download the zip file and unzip it to e.g. `%LOCALAPPDATA%\dotnet`. You then also need to add this folder to your profile's path. If after doing all this you type `dotnet` again, you should see:
 ```
 % dotnet   
 
@@ -27,7 +27,7 @@ On Windows, the base folder is `%LOCALAPPDATA%` (which should normally be `C:\Us
 * FitNesse - contains `fitnesse-standalone.jar` (the FitNesse application) and `plugins.properties` (its configuration file). This is the folder that the `-d` parameter of the FitNesse command line points to.
     * FitNesseRoot - root of the Wiki tree. Should contain `FibonacciTest.wiki` (amongst others).
     * ExtendedMath - root of the fixture code
-        * `ExtendedMathFixtures\bin\Deploy\net5.0` should contain `ExtendedMath.dll`, `ExtendedMathFixtures.dll` and `config.xml`. This is the folder you need to be in when you start FitNesse
+        * `ExtendedMathFixtures\bin\Deploy\net8.0` should contain `ExtendedMath.dll`, `ExtendedMathFixtures.dll` and `config.xml`. This is the folder you need to be in when you start FitNesse
 * FitSharp - the FitSharp test runner
     * `lib\net8.0` should contain `Runner.dll` and `fitSharp.dll` 
 
