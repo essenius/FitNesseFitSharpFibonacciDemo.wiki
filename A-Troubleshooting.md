@@ -29,7 +29,7 @@ On Windows, the base folder is `%LOCALAPPDATA%` (which should normally be `C:\Us
     * ExtendedMath - root of the fixture code
         * `ExtendedMathFixtures\bin\Deploy\net5.0` should contain `ExtendedMath.dll`, `ExtendedMathFixtures.dll` and `config.xml`. This is the folder you need to be in when you start FitNesse
 * FitSharp - the FitSharp test runner
-    * `lib\net6.0` should contain `Runner.dll` and `fitSharp.dll` 
+    * `lib\net8.0` should contain `Runner.dll` and `fitSharp.dll` 
 
 On Macs, the base folder is `~/Documents`, the rest is the same (except for the folder separator)
 
@@ -43,11 +43,11 @@ TEST_RUNNER=dotnet
 ```
 PC:
 ```
-FITSHARP_HOME=${LOCALAPPDATA}\\FitSharp\\lib\\net6.0
+FITSHARP_HOME=${LOCALAPPDATA}\\FitSharp\\lib\\net8.0
 ```
 Mac:
 ```
-FITSHARP_HOME=${HOME}/Documents/FitSharp/lib/net6.0
+FITSHARP_HOME=${HOME}/Documents/FitSharp/lib/net8.0
 ```
 
 The command pattern tells FitNesse how to run the test runner. The `-c` parameter specifies the config file which is by convention called `config.xml` and is expected in the assembly folder.
@@ -68,7 +68,7 @@ It might make sense to copy the Command seen here, break out of FitNesse and run
 ```
 Starting FitNesse on port: 8080
 ^C%
-% dotnet /Users/essenius/Documents/FitSharp/lib/net6.0/Runner.dll -c ./config.xml 1
+% dotnet /Users/essenius/Documents/FitSharp/lib/net8.0/Runner.dll -c ./config.xml 1
 Suite configuration file './config.xml' does not exist.
 Usage:
 	dotnet [ -r runnerClass ][ -a appConfigFile ][ -c suiteConfigFile ] ...
@@ -79,7 +79,7 @@ This shows that it could not find `config.xml`. Make sure you started FitNesse f
 Another possibility would be that the result is something like:
 ```
 System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
- ---> System.IO.FileNotFoundException: Could not load file or assembly '/Users/essenius/Documents/FitNesse/ExtendedMath/ExtendedMathFixtures/bin/Deploy/net5.0/ExtendedMathFixturesq.dll'. The system cannot find the file specified.
+ ---> System.IO.FileNotFoundException: Could not load file or assembly '/Users/essenius/Documents/FitNesse/ExtendedMath/ExtendedMathFixtures/bin/Deploy/net8.0/ExtendedMathFixturesq.dll'. The system cannot find the file specified.
 ```
 
 Here it is more likely that the content of the `config.xml` file is not correct. A typo was made in the `AddAssembly` entry (`q` too many):
@@ -105,7 +105,7 @@ By the way, if you make a change in `plugins.properties`, you will need to resta
 
 If the dotnet command shows the following, then FitSharp works fine:
 ```
-% dotnet /Users/essenius/Documents/FitSharp/lib/net6.0/Runner.dll -c ./config.xml 1
+% dotnet /Users/essenius/Documents/FitSharp/lib/net8.0/Runner.dll -c ./config.xml 1
 Slim -- V0.5
 ```
 If that is the case, you can break out of it, restart FitNesse and check if your problem is solved.
